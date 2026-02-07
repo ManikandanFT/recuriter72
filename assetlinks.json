@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.talent_force_recruiter",
+    "sha256_cert_fingerprints": [
+      "DB:CA:E6:4F:B6:F1:07:7B:26:9F:7F:1C:2A:0C:59:1B:AE:EE:C7:E9:E8:2E:CD:3C:8B:E4:14:31:4C:82:44:74"
+    ]
+  }
+}]
